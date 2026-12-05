@@ -20,9 +20,8 @@ Revana Studio then appears in the Start menu under **Revana**. iPhone videos (HE
 
 ### Mac
 
-1. Open `Revana-Studio-mac-arm64.dmg`. A window opens with Revana Studio on the left and your Applications folder on the right.
-2. Drag **Revana Studio** onto **Applications**, then close the window.
-3. Open Revana Studio from Applications. The first time, the Mac asks if you're sure you want to open an app downloaded from the internet. Click **Open**.
+1. Open `Revana-Studio-mac-arm64.dmg` and drag **Revana Studio** into **Applications**.
+2. Open it from Applications. The first time, the Mac asks if you're sure you want to open an app downloaded from the internet. Click **Open**.
 
 The Mac app is signed and checked by Apple (notarized). The same app also comes as `Revana-Studio-mac-arm64.zip` if you'd rather unzip it.
 
